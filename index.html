@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try CICC | Coconut Island Caribbean Cuisine</title>
+<meta name="description" content="Try Coconut Island Caribbean Cuisine in Lutz, Florida. View our live Square menu, order Caribbean favorites, and request catering.">
+<style>
+:root{--navy:#071b2d;--blue:#087fa3;--aqua:#14b8b0;--yellow:#ffc72c;--coral:#ef5a3c;--cream:#fff8e8;--ink:#17222d;--green:#237a57}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+a{text-decoration:none;color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 4px 18px #0003}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:22px;min-height:78px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900}.brandmark{font-size:35px}
+.brand small{display:block;color:var(--yellow);font-weight:700;letter-spacing:.08em}
+.links{display:flex;align-items:center;gap:20px;font-weight:700;font-size:14px}
+.btn{display:inline-block;padding:13px 20px;border-radius:999px;font-weight:900;transition:.2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}.yellow{background:var(--yellow);color:#131313}.outline{border:2px solid white;color:white}
+.hero{min-height:680px;color:white;display:grid;align-items:center;position:relative;overflow:hidden;background:
+radial-gradient(circle at 85% 25%,#42cfcb 0 10%,transparent 34%),
+linear-gradient(120deg,#06223a 0%,#075b7d 52%,#12a7a4 100%)}
+.hero:before{content:"";position:absolute;inset:0;background:
+radial-gradient(circle at 75% 80%,#ffc72c 0 3%,transparent 3.5%),
+radial-gradient(circle at 83% 69%,#ef5a3c 0 5%,transparent 5.5%),
+radial-gradient(circle at 92% 79%,#237a57 0 7%,transparent 7.5%);
+opacity:.8}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;padding:85px 0}
+.eyebrow{color:var(--yellow);font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(48px,7vw,88px);line-height:.92;margin:14px 0 18px;text-transform:uppercase}
+.slogan{font-family:Georgia,serif;font-style:italic;font-size:clamp(25px,3vw,39px);color:var(--yellow);margin:0 0 20px}
+.lead{font-size:19px;max-width:660px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.food-art{background:#fff;border:12px solid #fff;border-radius:50%;width:min(510px,92vw);aspect-ratio:1;box-shadow:0 25px 60px #001a;display:grid;place-items:center;transform:rotate(-4deg);position:relative}
+.food-art:after{content:"🍗  🍛\A 🥘  🍌";white-space:pre;font-size:92px;line-height:1.15;text-align:center;filter:drop-shadow(0 8px 4px #0003)}
+.badge{position:absolute;right:-15px;bottom:35px;background:var(--coral);padding:15px 22px;border-radius:16px;color:#fff;font-weight:900;transform:rotate(4deg)}
+.orderbar{background:var(--yellow);padding:25px 0}.ordergrid{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:14px;align-items:center}
+.platform{background:white;padding:17px;border-radius:14px;text-align:center;font-weight:900;box-shadow:0 5px 15px #0002}.platform small{display:block;font-weight:500;color:#555}
+section{padding:82px 0}.section-title{text-align:center;margin-bottom:38px}.section-title h2{font-size:clamp(34px,5vw,58px);margin:4px;text-transform:uppercase}.section-title p{max-width:700px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 12px 30px #17222d18}
+.card-img{height:190px;display:grid;place-items:center;font-size:76px;background:linear-gradient(145deg,#ffe298,#ffb55c)}
+.card-body{padding:22px}.card h3{margin:0 0 7px}.price{color:var(--coral);font-weight:900;font-size:20px}
+.blue{background:var(--blue);color:white}.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.story-art{min-height:410px;border-radius:28px;background:linear-gradient(145deg,#ffc72c,#ef5a3c);display:grid;place-items:center;font-size:150px;box-shadow:0 25px 45px #0025}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.list div{background:#ffffff19;padding:14px;border-radius:12px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}.panel{background:#fff;padding:30px;border-radius:22px;box-shadow:0 12px 30px #17222d15}
+.qr{max-width:220px;width:100%;display:block;margin:15px auto;border:12px solid white;box-shadow:0 8px 25px #0002}
+.socials{display:flex;flex-wrap:wrap;gap:10px}.social{padding:12px 16px;border-radius:10px;background:var(--navy);color:white;font-weight:800}
+footer{background:var(--navy);color:#fff;padding:45px 0 28px;text-align:center}footer .slogan{font-size:26px}
+.note{font-size:12px;opacity:.72;margin-top:20px}
+@media(max-width:900px){.links a:not(.btn){display:none}.hero-grid,.split,.contact{grid-template-columns:1fr}.food-art{width:390px;margin:auto}.ordergrid{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.brand div{font-size:13px}.nav{min-height:68px}.hero-grid{padding:58px 0}.food-art{width:285px}.food-art:after{font-size:58px}.badge{font-size:12px}.ordergrid,.cards,.list{grid-template-columns:1fr}section{padding:60px 0}}
+</style>
+<link rel="canonical" href="https://trycicc.com/">
+<meta property="og:title" content="Try CICC | Coconut Island Caribbean Cuisine">
+<meta property="og:description" content="Authentic Caribbean Cuisine — You'll Go Nuts for Coconut.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://trycicc.com/">
+<meta name="theme-color" content="#071b2d">
+<link rel="manifest" href="site.webmanifest">
+</head>
+<body>
+<header class="top">
+ <div class="wrap nav">
+  <a class="brand" href="#home"><span class="brandmark">🥥</span><div>COCONUT ISLAND<br>CARIBBEAN CUISINE<small>CICC</small></div></a>
+  <nav class="links"><a href="#menu">MENU</a><a href="#story">OUR STORY</a><a href="#catering">CATERING</a><a href="#contact">CONTACT</a><a class="btn yellow" href="https://www.coconutisl.com/s/order" target="_blank">ORDER NOW</a></nav>
+ </div>
+</header>
+
+<main id="home">
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div><div class="eyebrow">Welcome to Coconut Island</div><h1>Authentic<br>Caribbean<br>Cuisine</h1>
+   <p class="slogan">You'll Go Nuts for Coconut</p>
+   <p class="lead">Freshly prepared Caribbean favorites made with authentic island recipes, bold spices, quality ingredients, and warm Caribbean hospitality.</p>
+   <div class="actions"><a class="btn yellow" href="https://www.coconutisl.com/s/order" target="_blank">VIEW MENU & ORDER</a><a class="btn outline" href="#catering">BOOK CATERING</a></div>
+  </div>
+  <div class="food-art"><div class="badge">Made Fresh • Served with Island Love</div></div>
+ </div>
+</section>
+
+<div class="orderbar"><div class="wrap ordergrid">
+ <strong>Hungry? Choose your ordering platform:</strong>
+ <a class="platform" href="https://foodtruck.pub/order/menu.aspx?busid=10078&fsid=93600" target="_blank">🚚 Food Truck Pub<small>Pickup & truck ordering</small></a>
+ <a class="platform" href="https://www.ubereats.com/category/land-o-lakes-fl/caribbean" target="_blank">● Uber Eats<small>Find Coconut Island—Lutz</small></a>
+ <span class="platform">🟠 Grubhub<small>Direct profile link to be inserted</small></span>
+</div></div>
+
+<section id="menu"><div class="wrap">
+ <div class="section-title"><div class="eyebrow">Island Favorites</div><h2>Traditional Caribbean Dishes</h2><p>Made fresh every day with authentic seasonings and unforgettable island flavor.</p></div>
+ <div class="cards">
+  <article class="card"><div class="card-img">🍗</div><div class="card-body"><h3>Jerk Chicken</h3><p>Bold jerk seasoning, grilled flavor, and classic Caribbean sides.</p><a class="price" href="https://www.coconutisl.com/s/order">See current price →</a></div></article>
+  <article class="card"><div class="card-img">🥘</div><div class="card-body"><h3>Oxtail</h3><p>Slow-braised until tender in a rich, deeply seasoned island gravy.</p><a class="price" href="https://www.coconutisl.com/s/order">See current price →</a></div></article>
+  <article class="card"><div class="card-img">🍛</div><div class="card-body"><h3>Curry Chicken</h3><p>Caribbean curry, herbs, vegetables, and comforting home-style flavor.</p><a class="price" href="https://www.coconutisl.com/s/order">See current price →</a></div></article>
+  <article class="card"><div class="card-img">🥬</div><div class="card-body"><h3>Ackee & Callaloo</h3><p>A flavorful island favorite with a fresh vegetarian-inspired profile.</p><a class="price" href="https://www.coconutisl.com/s/order">See current price →</a></div></article>
+ </div>
+ <p style="text-align:center;margin-top:32px"><a class="btn yellow" href="https://www.coconutisl.com/s/order" target="_blank">VIEW THE FULL LIVE MENU</a></p>
+</div></section>
+
+<section class="blue" id="story"><div class="wrap split">
+ <div class="story-art">🌴</div>
+ <div><div class="eyebrow">From Our Kitchen to Your Community</div><h2 style="font-size:48px;margin:10px 0">Every Bite Brings You Closer to the Islands</h2>
+ <p>At Coconut Island Caribbean Cuisine, our food is prepared with authentic recipes, bold seasonings, quality ingredients, and genuine island hospitality. Whether you stop by the truck, order online, or invite us to cater your event, our goal is to serve food people remember.</p>
+ <p class="slogan">You'll Go Nuts for Coconut</p></div>
+</div></section>
+
+<section id="catering"><div class="wrap split">
+ <div><div class="eyebrow">Catering & Special Events</div><h2 style="font-size:48px;margin:10px 0">Bring the Caribbean to Your Celebration</h2>
+ <p>Perfect for corporate events, weddings, churches, festivals, birthdays, family reunions, school events, and private parties.</p>
+ <div class="list"><div>✓ Corporate Events</div><div>✓ Weddings</div><div>✓ Festivals</div><div>✓ Family Reunions</div><div>✓ Church Functions</div><div>✓ Private Parties</div></div>
+ <p><a class="btn yellow" href="mailto:orders@coconutisl.com?subject=Catering%20Inquiry">REQUEST CATERING</a></p></div>
+ <div class="panel"><h3>Book Coconut Island</h3><p>Tell us your date, location, guest count, and the type of event.</p><p><strong>Email:</strong><br><a href="mailto:orders@coconutisl.com">orders@coconutisl.com</a></p><p><strong>Phone:</strong><br><a href="tel:7276571868">727-657-1868</a></p></div>
+</div></section>
+
+<section id="contact" style="background:#f3ecd9"><div class="wrap">
+ <div class="section-title"><div class="eyebrow">Visit • Order • Follow</div><h2>Stay Connected</h2></div>
+ <div class="contact">
+  <div class="panel"><h3>Coconut Island Caribbean Cuisine</h3><p><strong>18859 N. US Highway 41<br>Lutz, FL 33549</strong></p><p><a href="tel:7276571868">727-657-1868</a><br><a href="mailto:info@coconutisl.com">info@coconutisl.com</a><br><a href="mailto:orders@coconutisl.com">orders@coconutisl.com</a></p>
+  <div class="socials"><a class="social" href="https://www.facebook.com/p/Coconut-Island-Cuisine-100083986292677/" target="_blank">Facebook</a><span class="social">Instagram</span><span class="social">X (formerly Twitter)</span></div>
+  <p class="note">Instagram and X buttons are ready for the exact profile URLs.</p></div>
+  <div class="panel" style="text-align:center"><h3>Scan to View Our Menu & Order Online</h3><img class="qr" src="menu-qr.png" alt="QR code linking to Coconut Island menu"><p><strong>Pickup • Delivery • Catering</strong></p></div>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><h2>🥥 Coconut Island Caribbean Cuisine</h2><p>Authentic Caribbean Cuisine</p><p class="slogan">You'll Go Nuts for Coconut</p><p>© 2026 Coconut Island Caribbean Cuisine. All rights reserved.</p></div></footer>
+</body></html>

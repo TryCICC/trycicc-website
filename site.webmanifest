@@ -1,0 +1,9 @@
+{
+  "name": "Coconut Island Caribbean Cuisine",
+  "short_name": "Try CICC",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8e8",
+  "theme_color": "#071b2d",
+  "description": "Authentic Caribbean Cuisine in Lutz, Florida."
+}
